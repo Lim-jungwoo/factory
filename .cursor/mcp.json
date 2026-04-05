@@ -1,0 +1,38 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/jungwoo/git-code/factory"
+      ]
+    },
+    "postgres": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-postgres",
+        "postgresql://factory:factory@localhost:5433/factory"
+      ]
+    },
+    "browser-devtools": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "browser-devtools-mcp"
+      ]
+    },
+    "git": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "git-mcp-server"
+      ],
+      "env": {
+        "GIT_DEFAULT_PATH": "/Users/jungwoo/git-code/factory",
+        "GIT_LOG_LEVEL": "warn"
+      }
+    }
+  }
+}
